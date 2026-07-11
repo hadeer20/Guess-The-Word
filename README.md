@@ -24,7 +24,8 @@ A simple and interactive word guessing game built using HTML, CSS, JavaScript, a
 
 ## 🌐 Live Demo
 
-(Add your GitHub Pages link here)
+
+[Live Demo Link](https://hadeer20.github.io/Guess-The-Word/)
 
 ## 📂 How to Run
 
