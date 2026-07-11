@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/all.min.css">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+    <h1 class="text-center p-4 bg-white mb-5 "></h1>
+   <div class="guess-game container text-center row mt-4 mx-auto">
+        <div class="game-area col-12 col-lg-8">
+            <div class="inputs"></div>
+            <div class="control d-flex align-items-center justify-content-center flex-column flex-sm-row">
+                <button class="check fw-bold">Check Word</button>
+                <button class="hint fw-bold"><span></span> Hints</button>
+            </div>
+            <div class="message"></div>
+        </div>
+        <div class="key-colors col-12 col-lg-4">
+            <h2>Key Colors</h2>
+            <div class="key-color d-flex align-items-center bg-white p-3 mb-2">
+                <div class="key inplace"></div>
+                <div class="key-text fw-bold fs-5">Letter is correct and in place</div>
+            </div>
+             <div class="key-color d-flex align-items-center bg-white p-3 mb-2">
+                <div class="key notplace"></div>
+                <div class="key-text fw-bold fs-5">Letter is correct but not in place</div>
+            </div>
+             <div class="key-color d-flex align-items-center bg-white p-3 mb-2">
+                <div class="key wrong"></div>
+                <div class="key-text fw-bold fs-5">Letter is wrong</div>
+            </div>
+        </div>
+    </div>
+    <footer class="text-center text-white p-4  w-100 "></footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/game.js"></script>
+     
+</body>
+</html>
